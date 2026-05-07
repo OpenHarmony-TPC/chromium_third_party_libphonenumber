@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libphonenumber",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "9d46308f313f2bf8dbce1dfd4f364633ca869ca7",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/libphonenumber.git@9d46308f313f2bf8dbce1dfd4f364633ca869ca7",
+        "Description": "第三方软件libphonenumber，国际电话号码解析和验证库"
+    }
+]
